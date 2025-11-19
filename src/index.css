@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Reset khổ giấy: Ép buộc full màn hình */
+:root, html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Ghi đè các thuộc tính mặc định của Vite */
+#root {
+  width: 100% !important;
+  max-width: none !important; /* Quan trọng: Gỡ bỏ giới hạn 1280px */
+  margin: 0 !important;
+  padding: 0 !important;
+  display: block !important;  /* Quan trọng: Gỡ bỏ display flex */
+  text-align: left;
+}
